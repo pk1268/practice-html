@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="print">
+    <button ondblclick="naam()">submit</button>
+    <h1>1</h1>
+    <h1>2</h1>
+    <h1>3 </h1>
+
+        <button onmouseenter="check()">Check</button>
+   
+</body>
+<script>
+    let a=false;
+    let b=3;
+    let c="sk";
+    let d=[];
+    let e={
+        "1":"Hello",
+        "2":"Hi"
+
+    };
+    let f=new Date();
+    document.write(typeof f);
+
+    function naam(){
+        let user=document.getElementsByName('print')[0].value;
+        document.getElementsByName('print')[0].value="";
+        document.getElementsByTagName("h1")[1].innerHTML=user.value;
+    }
+     function check(){
+         //alert("hello!");
+    setInterval(
+        function(){
+            alert("hello!");
+        },
+        4000
+    );
+    setInterval(a,b);
+     }
+   
+</script>
+</html>

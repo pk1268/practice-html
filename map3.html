@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map1</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let map=new Map([
+        ["one",100],
+        ["two",200],
+        ["three",300],
+        ["four",400],
+        ["five",500],
+        
+        ]);
+        a=map.get("two");
+        map.set("six",600);
+        console.log(map);
+        console.log(map.has("five"));
+
+        console.log(map.size);
+
+        map.forEach(function(val,keys){
+            console.log(keys,val);
+        });
+        for(r of map){
+            console.log(r);
+        };
+
+        for(r of map.keys()){
+            console.log(r);
+        };
+
+        for(r of map.values()){
+            console.log(r);
+        };
+
+        for(r of map.entries()){
+            console.log(r);
+        };
+
+
+        // let table=new Map([
+        //     ["six",600],
+        //     ["seven",700],
+        //     ["eight",800],
+        // ]);
+        // p=table.get("seven");
+        // console.log(p);
+
+        // table.set("nine",900);
+        // console.log(table);
+        // console.log(table.has("eight"));
+
+        // console.log(table.size);
+
+        // table.forEach(function(val,keys){
+        //     console.log(val,keys);
+        // });
+        
+</script>
+</html>

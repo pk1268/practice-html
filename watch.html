@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+           
+            font: sans-serif;
+            font-size: 50px;
+            text-align: center;
+            margin-top: 300px;
+            color: red;
+             height: 300px;
+            width: 400px;
+            margin: auto;
+            background-color: aqua;
+            box-shadow: 30px 10px 10px;
+            border-radius: 10px;
+            text-shadow: 10px 10px 10px;
+
+        }
+        h1:hover{
+            color: blue;
+        }
+    </style>
+</head>
+<body onload="time()">
+    <h1></h1>
+    
+</body>
+<script>
+
+    
+    
+  
+    function time(){
+        let date= new Date();
+       
+        let hour= date.getHours();
+         
+        let minute= date.getMinutes();
+        
+        let second= date.getSeconds();
+     
+        let s= "AM";
+
+      if(hour >= 12){
+         s = "PM";
+        }
+        if(hour >  12){
+         hour = hour-12;
+
+       }
+       hour=hour < 10 ? "0" + hour : hour;
+       minute=minute < 10 ? "0" + minute : minute;
+       second=second < 10 ? "0" +  second : second;
+
+      let currentTime = hour + " : " + minute + " : " + second+" : "+s;  
+      
+      document.getElementsByTagName("h1")[0].innerText=currentTime;
+      setTimeout(time,1000);
+        }
+
+</script>
+</html>

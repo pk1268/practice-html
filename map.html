@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map1</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let x=new Set(['one','two','three','four']);
+    x.add("five");
+    console.log(x);
+    console.log(x.has("two"));
+
+    for(y of x){
+        console.log(y);
+    };
+
+    x.forEach(function(val){
+        console.log(val);
+    });
+    p=x.values();
+    for(a of p){
+        console.log(a);
+    };
+    m=x.keys();
+    for(y of m){
+        console.log(y);
+            };
+            p=x.entries();
+            for(y of p){
+                console.log(y);
+            };
+</script>
+</html>

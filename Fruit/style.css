@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.hearder{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    background-color: rgb(128, 255, 0);
+}
+.hearder img{
+    width: 90px;
+    border-radius: 50%;
+}
+.hearder a {
+    font-size: 30px;
+    text-decoration: none;
+}
+.hearder input {
+    margin-top: 10px;
+    width: 120px;
+    height: 15px;
+    border-radius: 20px;
+}
+.hearder02 marquee{
+    font-size: 20px;
+    color: #fff;
+
+}
+
+
+
+.product01{
+    height: 800px;
+    
+    text-align: center;
+    margin-top: 30px;
+    background-image: url('img/pine.jpg');
+    background-size: cover;
+
+}
+marquee{
+    color: red;
+}
+.product01 h1{
+    font-size: 46px;
+    line-height: 64px;
+    color: #0d0c0c;
+    margin-bottom: 10px;
+}
+.pro-container{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.pro {
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #750cd7;
+    position: relative;
+    margin: 10px 0;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.pro img {
+    width: 100%;
+    border-radius: 20px;
+}
+.des span{
+    display: flex;
+    text-align: start;
+    margin: 5px;
+}
+.des h4{
+    text-align: start;
+    margin-left: 4px;
+}
+.star {
+    margin: 2px;
+   display: flex;
+    text-align: start;
+    flex-direction: row;
+    color: #F3B519;
+}
+.star i{
+    font-size: 12px;
+    margin: 1px;
+}
+.des h3{
+    text-align: start;
+    font-size: 22px;
+    margin: 1px;
+}
+ .cart {
+   font-size: 29px;
+    color: #088178;
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+}

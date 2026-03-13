@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number validation</title>
+</head>
+<body>
+    Please enter your number<br>
+    <input type="text" name="name" onkeyup="valu(this)">
+    <div id="result"></div>
+    
+</body>
+<script>
+    document.getElementById('result').style.color="red";
+
+
+    function valu(Subkuch){
+
+        if(isNaN(Subkuch.value)){
+          let x= document.getElementById('result').innerText="Please enter numbers only!";
+          alert(x);
+
+        }else{
+            document.getElementById('result').innerText="";
+
+            if(Subkuch.value.length >10){
+                document.getElementById("result").innerText="Please enter only ten digits.";
+            }else{
+                document.getElementById("result").innerText="";
+            }
+        }
+    };
+</script>
+</html>

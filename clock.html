@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java5</title>
+</head>
+<body>
+    <botton onclick="start()">Start</botton>
+    <button onclick="stop()">stop</button>
+    
+</body>
+<script>
+    let x;
+    function start(){
+        x=setTimeout(
+            function(){
+                document.write("<h1>Hello Everyone!")
+            },
+            5000
+        );
+    }
+    function stop(){
+        clearTimeout(x);
+
+    }
+</script>
+</html>

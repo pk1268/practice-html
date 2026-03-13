@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    <button onclick="getdate()">DATE</button>
+      <button onclick="getYEAR()">YEAR</button>
+      <button onclick="getMOUNTH()">MOUNTH</button>
+      <button onclick="getHOUR()">HOUR</button>
+      <button onclick="getDAY()">DAY</button>
+      <button onclick="getMINUTE()">MINUTE</button>
+      <button onclick="getTIMe()">TIME</button>
+      <button onclick="getSECOND()">SECOND</button>
+      <button onclick="getDATETODAY()">TODAY's Date </button>
+      
+    
+</body>
+<script>
+    let date=new Date();
+
+    document.write("<b>"+"<br><br><br>"+date+"<br>");
+    function getDate(){
+        document.getElementById('res').innerText=date;
+
+    }
+    function getYear(){
+        year=date.getFullYear();
+        document.getElementById('res').innerText=Year;
+
+    }
+    function getMonth(){
+          month=date.getFullmonth();
+        document.getElementById('res').innerText=month;
+
+    }
+    function getMonth(){
+        month=["january","february","march","april","may","june","julay","august","september","octumber","november","december"];
+        document.getElementById('res').innerText=month[date.getMonth()];
+        
+    }
+    function getHour(){
+        hour=date.getHours();
+        document.getElementById('res').innerText=hour;
+    }
+      
+    function getDateToday(){
+        todate=date.getDate();
+        document.getElementById('res').innerText=today;
+
+    }
+    function getMinute(){
+        minute=date.getDay();
+        document.getElementById('res').innerText=minute;
+    }
+    
+    
+</script>
+</html>

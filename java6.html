@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java6</title>
+    <script>
+       // let x=this;
+      //  alert(x);
+       // document.write(x);
+
+        let x={
+            fName:"ntpc",
+            SecName:maiti,
+            fulName:function(){
+                return this.fName+this.SecName;
+            }
+
+        };
+        document.write("<h1>"+x.fullName()+"</h1>");
+
+        function remove(e){
+            e.style.display="none";
+        }
+    </script>
+</head>
+<body>
+    <br>
+    <button onclick="this.style.display='none'">Click me!</button>
+    <button onclick="this .style.background='red'">Click me again!</button>
+
+    <button onclick="remove(this)">CLICK ME ONCE AGAIN</button>    
+</body>
+</html>

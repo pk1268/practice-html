@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java3</title>
+    <style>
+        #main{
+            font-size: 200px;
+            color: rgb(204, 10, 10);
+            margin-top: 300px;
+            margin-left: 600px;
+            text-shadow: 10px 10px 20px rgb(44, 24, 224);
+        }
+    </style>
+</head>
+<body>
+    <h1 id="main"></h1>
+    <button onclick="stop()">stop</button>
+    
+</body>
+<script>
+    let x=setInterval(count,2000);
+    let c=0;
+    function count(){
+        document.getElementById('main').innerText=c;
+        c++;
+    }
+    function stop(){
+        clearInterval(x);
+    }
+</script>
+</html>

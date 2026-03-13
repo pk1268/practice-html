@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java4</title>
+    <style>
+        #main{
+            font-size: 50px;
+            color: blue;
+            text-align: center;
+            margin-top: 300px;
+            cursor: pointer;
+            transition: 2s;
+            font-family: 'Courier New', Courier, monospace;
+            text-shadow: 10px 10px 20px rgb(28, 211, 71);
+        }
+    </style>
+</head>
+<body>
+    <div id="main" onmouseenter="change()" onmouseleave="unchange()">HELLO EVERYONE! </div>
+
+    
+</body>
+<script>
+    function change(){
+        
+        document.getElementById('main').style.fontSize="100px";
+        document.getElementById('main').style.color="red";
+        document.getElementById('main').style.fontFamily="verdana";
+
+    }
+    function unchange(){
+        document.getElementById('main').style.fontSize="50px";
+        document.getElementById('main').style.color="blue";
+        document.getElementById('main').style.fontFamily="monospace";
+        document.getElementById('main').style.fontWeight="bolder";
+    }
+</script>
+</html>

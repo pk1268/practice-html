@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 900px;
+            width: 800px;
+            border: 10px solid red;
+            background-color: bisque;
+            margin: auto;
+            /* display: flex; */
+        
+        }
+        nav{
+          
+          margin-left: 200px;
+            
+          
+        }
+        .box1{
+            margin-left: 30px;
+            gap: 40px;
+        }
+        label{
+            font-size: 30px;
+        
+        }
+        input{
+            height: 25PX;
+            width: 200px;
+
+        }
+        h1{
+        
+            color: blue;
+
+        }
+        h1:hover{
+           color: rgb(165, 42, 42);
+        }
+        button{
+            margin: left;
+        }
+      
+
+        
+    </style>
+</head>
+<body>
+   <form>
+    <div class="main">
+        <nav><h1>REGISTRATION FORM </h1></nav>
+        <div class="box1">
+           
+                <label>NAME:-</label>
+               
+                <input type="text" onclick="button()" id="name">
+
+                <label>LAST NAME:-</label>
+                <input type="text" onclick="button1()" id="lastn">
+                <br><br>
+            
+              <label for="">Add :-</label>
+               <input type="text" ><br><br><br>
+ 
+               <label for="">Pin :-</label>
+               <input type="text"><br><br><br>
+
+               <label for="">Address:-</label>
+                <input type="text"onclick="button1()" Id="address"><br><br><br>
+
+      
+               <label for="">Date of birth:-</label>
+               <input type="date"><br><br><br>
+
+              <label for="">Mobile No :-</label>
+               <input type="tel" size="1" value="+91"><br><br><br>
+
+               <label for="">Geneder:-</label>
+               <input type="radio" name="gender" value="gender">male
+               <input type="radio" name="gender" value="gender">female<br><br><br>
+        
+                <label  for="">Email Id:-</label>
+               <input type="email"><br><br><br>
+
+                
+
+              <label>Results</label><br><br><br>  
+               <input type="button" name="btn" value="btn"> 
+             
+
+    
+
+                <!--     
+                 <label>Sumit</label><br><br><br>   -->
+                 
+               <input type="button" name="submit" value="submit"> 
+     </div><br><br>
+   </div>
+
+   </form>
+   
+  
+    
+</body>
+ <script>
+    function button(){
+        let x=prompt("enter your name","");
+        document.getElementById("name").value=x;
+    }
+    function button1(){
+        let i=prompt("enter your  last name","");
+        document.getElementById("lastn").value=i;
+    }
+    function button1(){
+        let p=prompt("enter your  adderse","");
+        document.getElementById("adderse").value=p;
+    }
+ </script>
+</html>

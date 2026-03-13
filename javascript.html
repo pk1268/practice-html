@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .from{
+          height: 100px;
+          width: 100px;
+          color: red;
+          position: sticky;
+          text-align: center;
+          top: 100px;
+        
+        }
+        h2{
+          display: flex;
+          justify-content: center;
+        }
+        .box1{
+          height: 100px;
+          width: 80px;
+          border: 20px;
+          justify-content: center;
+          
+        }
+    
+    
+    </style>
+</head>
+<body>
+  <button onclick="name()">
+    
+  </button>
+         
+      <div style="height:900px; width: 800px; border:  10px solid red ; margin:100px auto; background-color: rgb(205, 238, 17); padding: 100px;
+     box-shadow:4px 2px 2px; color:rgb(57, 31, 221)">
+         <h2 >Form</h2>
+
+    <div class="Box"><lable>First Name:- </lable>
+        <input type="text" onclick="nnme()" id="nm"><br><br><br>
+        </div>
+
+    <div class="Box1"><lable1>Last Name:- </lable1>
+        <input type="text" placeholder="enter your last name"><br><br><br>
+      </div>
+
+      <div class="Box">
+        <div class="Box1">
+
+        </div>
+      </div>
+      <div class="Box3"><lable>Address:- </lable>
+          <textarea name=""placeholder="enter your last Address" id=""></textarea><br><br><br>
+         </div>
+
+        <div class="Box4"><lable>Pin:- </lable>
+          <input type="text" placeholder="enter your last pin"><br><br><br>
+           </div>
+
+           <div class="Box5"><lable>Mobile Number:- </lable>
+          <input type="text" placeholder="enter your last mobile number "><br><br><br>
+           </div>
+
+        <div class="Box6"><lable>Date OF BIRTH :- </lable>
+          <input type="date" placeholder="enter your last date of birthday"><br><br><br>
+            </div>
+
+           <div class="Box7"><lable>Geneder:- </lable>
+           <input type="radio" name="geneder f">F<br><br><br>
+            </div>
+
+        <div class="Box8"><lable><Details></Details></lable><br><br>
+          <input type="text" placeholder="enter your last Details"><br><br><br>
+        
+
+          </div>
+          
+       <!-- <select id="opeation"> -->
+
+
+      </select> 
+       <label>Results</label><br><br><br>  
+      <input type="button" name="btn" value="btn"> 
+</div>
+       <style>
+        
+        
+    </style>
+</body>
+<script>
+  function nnme(){
+    let x=prompt("enter your nmae","");
+    document.getElementById('nm').value=x;
+  }
+</script>
+</html>

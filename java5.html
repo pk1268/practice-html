@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java-animation</title>
+    <style>
+        .yellowbox{
+            height: 500px;
+            width: 500px;
+            margin: 200px auto;
+            background-color: rgb(239, 239, 19);
+            position: relative;
+
+        }
+        #redbox{
+            height: 80px;
+            width:80px ;
+            background-color: rgb(199, 29, 29);
+            position: absolute;
+            top: 0px;
+            left: 0px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="move()">move</button>
+    <div class="yellowbox">
+        <div id="redbox"></div>
+    </div>
+    
+</body>
+<script>
+    function move(){
+        let laalbox=document.getElementById('redbox');
+        let pos=0;
+        let anim=setInterval(animate,5);
+
+        function animate(){
+            if(pos==420){
+                clearInterval(anim);
+            }else{
+                pos++;
+                laalbox.style.top=pos+"px";
+                laalbox.style.left=pos+"px";
+            }
+        }
+    }
+</script>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Please enter a number between 5 and 10.
+    <input type="text" name="" id="number"><br>
+    <button onclick="text()">Cliclk</button>
+    <h1 id="result"></h1>
+    
+</body>
+<script >
+    let num=document.getElementById('number');
+    function text(){
+       // alert(num.value);
+
+       let data=num.value;
+       try{
+        if(isNaN(data)){
+            throw "This is not a number.";
+        }else{
+            if(data < 5 || data >10){
+                throw "Number is out of range.";
+                
+            }else{
+              throw "Everything ok.";
+            }
+        }
+    }catch(err){
+        console.log("No work");
+        
+    }
+    finally{
+        num.value="";
+    }
+       };
+    
+
+</script>
+</html>
